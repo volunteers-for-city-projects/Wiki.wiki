@@ -1,0 +1,1 @@
+# [Фич-лист на 07.10.2023 21:30](https://docs.google.com/spreadsheets/d/16E4U-O1f4s9cwJPJoVYNeu4Rdukt2IOPaTHa2AgClkM/edit?usp=sharing)
