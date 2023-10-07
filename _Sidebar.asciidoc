@@ -9,8 +9,8 @@ https://github.com/volunteers-for-city-projects/Wiki/wiki/%D0%98%D1%81%D1%82%D0%
 .Требования
 [%collapsible]
 ====
-. link:./subitem3[Концепт продукта]
-. link:./subitem4[Фич-лист]
+. [Концепт продукта]
+. link:https://github.com/volunteers-for-city-projects/Wiki/wiki/features%E2%80%90list[Фич-лист]
 . link:./subitem51[Роли]
 . link:./subitem52[Пользовательские сценарии]
 . [Фунциональные требования]
