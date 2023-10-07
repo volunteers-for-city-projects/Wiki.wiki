@@ -10,9 +10,9 @@ https://github.com/volunteers-for-city-projects/Wiki/wiki/%D0%98%D1%81%D1%82%D0%
 [%collapsible]
 ====
 . [Концепт продукта]
-. link:https://github.com/volunteers-for-city-projects/Wiki/wiki/features%E2%80%90list[Фич-лист]
-. link:./subitem51[Роли]
-. link:./subitem52[Пользовательские сценарии]
+. link:https://github.com/volunteers-for-city-projects/Wiki/wiki/Features-list-history[Фич-лист]
+. [Роли]
+. [Пользовательские сценарии]
 . [Фунциональные требования]
 . [Нефунциональные требования]
 . [Внешние системы]
@@ -21,6 +21,7 @@ https://github.com/volunteers-for-city-projects/Wiki/wiki/%D0%98%D1%81%D1%82%D0%
 .Разработка
 [%collapsible]
 ====
+
 . link:https://github.com/volunteers-for-city-projects/Wiki/wiki/%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F-API[Спецификация API]
 ====
 .Дизайн
