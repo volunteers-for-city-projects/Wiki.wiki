@@ -10,4 +10,4 @@ Welcome to the Wiki!
 
 [Figma Design](https://www.figma.com/file/2cKiLq0Gzh7nGfN7MLhqdI/Untitled?type=design&mode=design&t=JP4RVnvOHH47weVB-1)
 
-[Figma User Flow] (https://www.figma.com/file/ibGgwHimmuxWJDldJktMVj/UserFlow?type=whiteboard&node-id=0%3A1&t=X1B9BY0vDg5wJgjU-1)
+[Figma User Flow](https://www.figma.com/file/ibGgwHimmuxWJDldJktMVj/UserFlow?type=whiteboard&node-id=0%3A1&t=X1B9BY0vDg5wJgjU-1)
