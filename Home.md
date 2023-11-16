@@ -1,7 +1,9 @@
 Welcome to the Wiki!
 
 Важные ссылки:
-[Наш сайт] (https://better-together.acceleratorpracticum.ru/#/)
+
+[Наш сайт](https://better-together.acceleratorpracticum.ru/#/)
+
 [Miro](https://miro.com/app/board/uXjVNfXpPfY=/?share_link_id=507851784773)
 
 [Фич-листы](https://github.com/volunteers-for-city-projects/Wiki/wiki/Features-list-history)
